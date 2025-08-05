@@ -1,0 +1,102 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f4f4;
+}
+
+/* NAVIGATION BAR */
+nav {
+    background-color: #333;
+    padding: 10px 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* HOME SECTION FLEX */
+.home-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #e0eafc, #cfdef3);
+    flex-wrap: wrap;
+}
+
+.profile-image img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    margin: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.profile-image img:hover {
+    transform: scale(1.05);
+}
+
+.intro-text {
+    max-width: 500px;
+    margin: 20px;
+}
+
+.intro-text h1 {
+    font-size: 2.5em;
+    color: #333;
+}
+
+.intro-text p {
+    font-size: 1.2em;
+    color: #555;
+    margin-top: 10px;
+}
+
+/* GENERAL SECTION STYLING */
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+h2 {
+    color: #333;
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+ul, ol {
+    text-align: left;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+ul li, ol li {
+    font-size: 1.1em;
+    margin-bottom: 10px;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+}
